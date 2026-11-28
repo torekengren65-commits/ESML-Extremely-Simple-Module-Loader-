@@ -1,8 +1,17 @@
 [package]
-name = "tor/class"
+name = "tor/esml"
+description = "Extremely Simple Module Loader"
 version = "0.1.0"
 registry = "https://github.com/UpliftGames/wally-index"
 realm = "shared"
+exclude = [
+  "sourcemap.json",
+  "roblox.yml",
+  "*.rbxl",
+  "*.rbxlx",
+  ".vscode",
+  "rokit.toml",
+  "selene.toml",
+]
 
 [dependencies]
-bytenet = "ffrostflame/bytenet@0.4.6"
