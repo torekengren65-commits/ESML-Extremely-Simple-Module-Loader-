@@ -8,7 +8,7 @@ Add to your `wally.toml`:
 
 ```toml
 [dependencies]
-esml = "tor/esml@0.1.0"
+esml = "torekengren65-commits/esml@0.1.0"
 ```
 
 ## Usage
